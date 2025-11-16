@@ -1,0 +1,77 @@
+html{
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+
+body{
+    margin: 0;
+}
+
+#nav{
+    background-color: blue;
+    color: white;
+    margin: 0;
+}
+
+h1{
+    font-size: 50px;
+    margin: 0;
+    padding: 10px;
+}
+
+span{
+    color: yellow;
+}
+
+#options{
+    background-color: lightgrey;
+    display: flex;
+    flex-direction: row-reverse;
+    padding: 20px;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+#content{
+    margin: 0 15px;
+    display: flex;
+    flex-direction: row;
+}
+
+h3{
+    color: blue;
+}
+
+#imgLeft{
+    width: 100%;
+    max-height: 480px;
+}
+
+#imgRight{
+    width: 45%;
+    max-height: 480px;
+}
+
+#left{
+    width: 65%;
+}
+
+#right{
+    width: 30%;
+    margin-left: 5%;
+}
+
+#box{
+    text-align: justify;
+    border: 3px dotted blue;
+    padding: 5px;
+}
+
+h3{
+    margin-left: 15px;
+}

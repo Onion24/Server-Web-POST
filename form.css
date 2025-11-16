@@ -1,0 +1,22 @@
+html{
+    font-family: Arial;
+}
+
+h1{
+    text-align: center;
+}
+
+#formContatto{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    margin: auto;
+    border: 1px solid black;
+    padding: 10px;
+}
+
+#bottone{
+    width: 30%;
+    margin: 5px auto;
+    padding: 5px;
+}
